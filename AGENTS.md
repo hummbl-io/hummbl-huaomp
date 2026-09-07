@@ -22,6 +22,7 @@ Agents working in this repository are responsible for:
 - Maintaining HUAOMP tooling (templates, validators, report generators)
 - Ensuring maximum epistemic breadth in analysis
 - Coordinating with hummbl-mtsmu for evidence-first verification
+- Distinguishing HUAOMP lenses from join operators (`hummbl-taxonomy` join taxonomy; NOT_CANON)
 - Documenting case studies and analysis sessions
 
 ## Session Rules
