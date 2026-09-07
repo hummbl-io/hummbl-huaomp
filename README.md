@@ -6,6 +6,11 @@
 
 HUAOMP is a structured exploration methodology that forces analysis through six orthogonal lenses before converging on a solution. It prevents premature narrowing -- the tendency to lock onto the first reasonable approach without examining the full solution space.
 
+HUAOMP is a methodology, not a join algebra. Meetings between disciplines
+are classified separately by the HUMMBL Join Taxonomy (`operator @
+altitude`). See [Join Taxonomy Crosswalk](docs/join-taxonomy-crosswalk.md).
+Lenses select which operator to consider; they are not the operators.
+
 The framework is designed for:
 - **Intent-to-spec generation**: Turning vague requirements into comprehensive specifications
 - **Scope expansion**: Discovering requirements, edge cases, and implications that initial analysis misses
@@ -78,6 +83,7 @@ docs/
   facilitation-guide.md   # How to run HUAOMP sessions
   case-studies.md         # Real examples of HUAOMP in action
   references.md           # Bibliography and intellectual lineage
+  join-taxonomy-crosswalk.md  # HUAOMP lenses vs join operators (draft)
 src/                      # HUAOMP tooling (templates, validators)
 tests/                    # Protocol compliance tests
 examples/                 # Annotated analysis sessions
