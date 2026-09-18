@@ -8,7 +8,7 @@ HUAOMP is a structured exploration methodology that forces analysis through six 
 
 HUAOMP is a methodology, not a join algebra. Meetings between disciplines
 are classified separately by the HUMMBL Join Taxonomy (`operator @
-altitude`). See [Join Taxonomy Crosswalk](docs/join-taxonomy-crosswalk.md).
+altitude`). See [Join Taxonomy Crosswalk](docs/research/join-taxonomy-crosswalk.md).
 Lenses select which operator to consider; they are not the operators.
 
 The framework is designed for:
@@ -83,7 +83,7 @@ docs/
   facilitation-guide.md   # How to run HUAOMP sessions
   case-studies.md         # Real examples of HUAOMP in action
   references.md           # Bibliography and intellectual lineage
-  join-taxonomy-crosswalk.md  # HUAOMP lenses vs join operators (draft)
+  research/join-taxonomy-crosswalk.md  # HUAOMP lenses vs join operators (draft)
 src/                      # HUAOMP tooling (templates, validators)
 tests/                    # Protocol compliance tests
 examples/                 # Annotated analysis sessions
