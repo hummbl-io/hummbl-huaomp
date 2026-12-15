@@ -113,10 +113,10 @@ HUAOMP draws from:
 
 ## Related HUMMBL Repos
 
-- [hummbl-mtsmu](../hummbl-mtsmu) -- Evidence-first verification methodology
-- [base120](https://github.com/hummbl-io/base120) -- Mental model framework
-- [HUMMBL-Unified-Tier-Framework](https://github.com/hummbl-io/HUMMBL-Unified-Tier-Framework) -- Problem complexity classification
-- [hummbl-governance](https://github.com/hummbl-io/hummbl-governance) -- Runtime safety primitives
+- `hummbl-mtsmu` (private) -- Evidence-first verification methodology
+- `base120` (private) -- Mental model framework
+- `HUMMBL-Unified-Tier-Framework` (private) -- Problem complexity classification
+- `hummbl-governance` (private) -- Runtime safety primitives
 
 ## License
 
