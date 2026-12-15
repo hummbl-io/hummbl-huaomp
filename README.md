@@ -120,4 +120,4 @@ HUAOMP draws from:
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
