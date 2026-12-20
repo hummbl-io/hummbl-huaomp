@@ -6,6 +6,9 @@ on:
   push:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
   source-validation:
     runs-on: ubuntu-latest
@@ -13,10 +16,23 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7
         with:
           python-version: "3.12"
+
+      - name: Check published documentation and private reporting policy
+        shell: bash
+        run: |
+          set -eu
+          for path in README.md SECURITY.md LICENSE docs/research/join-taxonomy-crosswalk.md; do
+            if [[ ! -f "$path" || -L "$path" || ! -s "$path" ]]; then
+              echo "Missing or invalid published file: $path" >&2
+              exit 1
+            fi
+          done
 
       - name: Compile source tree
         shell: bash
